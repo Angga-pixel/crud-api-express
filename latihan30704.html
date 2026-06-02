@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>202451191</title>
+</head>
+<body>
+    
+<button id="btn1">Klik Saya 1</button>
+<button class="btn2">Klik Saya 2</button>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const btn1 = document.getElementById("btn1");
+    const btn2 = document.querySelector(".btn2");
+
+    // Event untuk btn1 (cara JS)
+    btn1.addEventListener("click", () => {
+        btn1.style.backgroundColor = "tomato";
+        btn1.style.color = "white";
+        btn1.style.fontSize = "20px";
+
+        const newText = document.createElement("p");
+        newText.textContent = "Tombol 1 telah diklik!";
+        document.body.appendChild(newText);
+    });
+
+    btn1.addEventListener("mouseover", () => {
+        btn1.textContent = "Teks diubah!";
+    });
+
+    btn1.addEventListener("mouseout", () => {
+        btn1.textContent = "Klik Saya 1";
+    });
+
+    // Event untuk btn2
+    btn2.addEventListener("click", () => {
+        const msg = document.createElement("p");
+        msg.textContent = "Tombol 2 ditekan menggunakan addEventListener!";
+        msg.style.color = "blue";
+        document.body.appendChild(msg);
+    });
+});
+</script>
+
+</body>
+</html>

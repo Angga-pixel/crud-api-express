@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>202451191</title>
+</head>
+<body>
+    <p id="teks">halo dunia!</p>
+    <script>
+        document.getElementById("teks").textContent = "halo dari JavaScript!";
+    </script>
+    <h1>program web</h1>
+    <p>materi tentang</p
+    <b> pada JavaScript </b>
+    <script> 
+        const body = document.body;
+
+        const h1 = document.createElement('h1');
+        h1.textContent = '<b>selamat belajar dom</b>';
+
+        const namaSaya = document.createElement('p');
+        namaSaya.innerHTML = '<b>nama saya adalah budi</b>';
+
+        const namaKamu = document.createElement('p');
+        namaKamu.innerText = '<b>nama kamu adalah siapa</b>';
+
+        body.append(h1, namaSaya, namaKamu);
+    </script>
+</body>
+</html>

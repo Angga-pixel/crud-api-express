@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>202451191</title>
+</head>
+<body>
+
+<button id="btn1" onclick="gantiWarna()" onmouseover="ubahText()" onmouseout="oriText()">Klik Saya 1</button>
+<button class="btn2">Klik Saya 2</button>
+
+<script>
+    function gantiWarna() {
+        btn1.style.backgroundColor = 'blue';
+    }
+
+    function ubahText() {
+        btn1.textContent = 'Teks diubah!';
+    }
+
+    function oriText() {
+        btn1.textContent = 'Klik Saya 1';
+    }
+</script>
+
+</body>
+</html>
